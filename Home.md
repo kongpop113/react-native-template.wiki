@@ -1,3 +1,5 @@
+# Editing EXPO React Native Template with Redux and React Navigation
+
 The simplest React Native App that integrates Redux, Redux-persist, Redux-thunk and react-navigation. Its navigation can be accomplished using redux. 
 
 Usage:
