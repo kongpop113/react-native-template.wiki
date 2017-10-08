@@ -2,8 +2,6 @@
 
 The simplest React Native App that integrates Redux, Redux-persist, Redux-thunk and react-navigation. Its navigation can be accomplished using redux. 
 
-![](https://raw.githubusercontent.com/kongpop113/react-native-template/master/Screenshot_1507488454.png)
-
 Usage:
 1. Run `npm install` inside the project directory
 2. Open [Expo XDE](http://www.expo.io) 
